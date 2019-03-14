@@ -9,4 +9,5 @@
 4. Another resource when the plot is hard, eg. salt
 5. Customization of diggers for hard plots
 
-
+#Bugs
+1. On command prompt, hitting enter without a command will cause the prompt to disapear
